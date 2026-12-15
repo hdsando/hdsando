@@ -4,9 +4,13 @@ S.A.F.A. is an Excel/VBA project intended to support financial audit workflows: 
 
 [Profile](../README.md) · [Source modules](../src/vba/) · [Validation plan](VALIDATION.md)
 
+## Start here
+
+[Run the synthetic reconciliation](../demo/README.md) or [inspect the expected rows](../demo/expected.csv). The independent Python example covers account matching and integer differences. Excel validation remains separate.
+
 ## Repository status
 
-This repository contains VBA source files, exported forms, JSON configuration and design documentation. It does not currently include a packaged `.xlsm` workbook, synthetic demonstration dataset or published benchmark.
+This repository contains VBA source files, exported forms, JSON configuration and design documentation. It does not currently include a packaged `.xlsm` workbook or published benchmark.
 
 The version label “v10.0” appears in the existing project documentation. It does not establish a tested release or production readiness. The [earlier README](archive/SAFA_README_v10.md) is retained as a historical record.
 
@@ -45,7 +49,7 @@ The existing automated review records security concerns. Its scores and proposed
 ## Next evidence to publish
 
 - A reproducible workbook assembly procedure with Excel version and dependencies.
-- A synthetic input dataset with independently defined expected outputs.
+- Recorded comparison of Excel results with the published synthetic fixture.
 - Recorded functional tests, including failure cases and threshold boundaries.
 - A benchmark describing hardware, dataset size, repetitions and observed timings.
 - A current security review and a release with clear limitations.
