@@ -944,6 +944,7 @@ Public Sub ConstruireRapprochement()
 
     ' Parcours GL Proof
     For i = 2 To lGL
+        Dim matched As Boolean
         Dim keyGL As String, status As String, riskScore As Integer, riskFactors As String
         Dim balGL As Double, balBal As Double, ecart As Double
         Dim rowBal As Long
@@ -953,7 +954,8 @@ Public Sub ConstruireRapprochement()
 
         balGL = SafeVal(wsGL.Cells(i, 4).Value)
 
-        If dictBal.Exists(keyGL) Then
+        matched = dictBal.Exists(keyGL)
+        If matched Then
             ' Match trouvé
             rowBal = dictBal(keyGL)
             balBal = SafeVal(wsBal.Cells(rowBal, 3).Value)
@@ -993,7 +995,7 @@ Public Sub ConstruireRapprochement()
         outputArray(outRow, 7) = SafeVal(wsGL.Cells(i, 6).Value)
         outputArray(outRow, 8) = SafeVal(wsGL.Cells(i, 7).Value)
         outputArray(outRow, 9) = SafeVal(wsGL.Cells(i, 8).Value)
-        outputArray(outRow, 10) = IIf(dictBal.Exists(keyGL), "Match", "GL Only")
+        outputArray(outRow, 10) = IIf(matched, "Match", "GL Only")
         outputArray(outRow, 11) = GetAccountType(keyGL)
         outputArray(outRow, 12) = riskScore
         outputArray(outRow, 13) = riskFactors
