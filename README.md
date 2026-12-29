@@ -6,13 +6,19 @@ I am a banking internal auditor working on digital audit, financial and non-fina
 
 [Projects](#projects) · [Research](#research) · [S.A.F.A.](docs/SAFA.md) · [Professional background](docs/PROFILE.md) · [LinkedIn](https://www.linkedin.com/in/hyacinthe-djanan-sando/)
 
+## Try S.A.F.A. | Essayer S.A.F.A.
+
+[Run the nine-account example / Lancer la démonstration](demo/README.md) · [Expected results / Résultats attendus](demo/expected.csv)
+
+Reconcile two synthetic ledgers with Python, then compare the results against the Excel/VBA implementation. The example separates missing accounts from amount differences.
+
 ## Projects
 
 My projects connect financial analysis, audit practice, learning and digital product design.
 
 | Project | Focus | Availability |
 | --- | --- | --- |
-| **[S.A.F.A.](docs/SAFA.md)** | Financial audit automation, reconciliation and anomaly analysis | Public source |
+| **[S.A.F.A.](docs/SAFA.md)** | Financial audit automation, reconciliation and anomaly analysis | VBA source + Python demo |
 | **[FINLIFE](docs/PROJECTS.md#finlife)** | Personal finance and budgeting for African users | Private development |
 | **[KILIMA](docs/PROJECTS.md#kilima)** | Applied research on financial inclusion and explainable decision support | Private prototype |
 | **[illimna](docs/PROJECTS.md#illimna)** | Interactive learning and project management exam preparation in French | Private development |
@@ -57,6 +63,8 @@ An Excel/VBA project for financial audit workflows, with source modules covering
 ## En français
 
 Auditeur interne bancaire, je travaille sur la transformation digitale de l'audit, l'analyse des données et les risques financiers et non financiers. Mon parcours associe la pratique bancaire, la recherche appliquée sur la détection de fraude et l'enseignement de la finance digitale à l'UCAC.
+
+[Tester le rapprochement de neuf comptes fictifs](demo/README.md) avec Python, sans dépendance externe.
 
 Sur GitHub, je présente les sources de **S.A.F.A.** et les éléments nécessaires pour en examiner le fonctionnement. Un indicateur d'anomalie aide à orienter une investigation ; il ne constitue pas, à lui seul, une preuve de fraude.
 

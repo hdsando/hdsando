@@ -1,0 +1,10 @@
+account,gl,balance,difference,status,source
+001,125000,125000,0,OK,Match
+002,90100,90000,100,OK,Match
+003,80000,80101,-101,Ecart à analyser,Match
+004,0,0,0,Sans mouvement,Match
+005,-7000,0,-7000,Présent GL / Absent Bal,GL Only
+006,0,0,0,Sans mouvement,GL Only
+007,12,-200,212,Ecart à analyser,Match
+008,0,4500,-4500,Présent Bal / Absent GL,Balance Only
+009,0,0,0,Sans mouvement,Balance Only
